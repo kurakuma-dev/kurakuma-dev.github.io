@@ -398,5 +398,26 @@
   addEventListener('scroll',ocultar,{passive:true});
 })();
 </script>
+<script>
+/* Enlaces con #sección (p. ej. #relatos): los navegadores internos, como el de Instagram, saltan antes de que la página termine de cargar
+   y quedan mal colocados. Aquí se vuelve a la sección cuando todo está listo y mientras el contenido cambia de altura. */
+(function(){
+  var id; try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}
+  if(!id) return;
+  var activo=true, t0=Date.now();
+  function ir(){var el=document.getElementById(id); if(el&&activo) el.scrollIntoView({behavior:'instant',block:'start'});}
+  function parar(){activo=false;}
+  ['wheel','touchstart','keydown','mousedown'].forEach(function(ev){addEventListener(ev,parar,{once:true,passive:true});});
+  function iniciar(){
+    ir();
+    if('ResizeObserver' in window){
+      var ro=new ResizeObserver(function(){ if(!activo||Date.now()-t0>4000){ro.disconnect();return;} ir(); });
+      ro.observe(document.body);
+      setTimeout(function(){ro.disconnect();},4000);
+    }
+  }
+  if(document.readyState==='complete') iniciar(); else addEventListener('load',iniciar);
+})();
+</script>
 </body>
 </html>
