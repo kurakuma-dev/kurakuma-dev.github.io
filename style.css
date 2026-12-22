@@ -84,6 +84,12 @@ section{padding:8px 0 24px}
 .bocetos{display:block;columns:3 220px;column-gap:18px}
 .bocetos figure{aspect-ratio:auto;background:none;margin:0 0 18px;break-inside:avoid}
 .bocetos img{height:auto;object-fit:initial}
+.bocetos img {
+  -webkit-user-drag: none;
+  user-select: none;
+  pointer-events: none;
+}
+
 .bocetos figure:nth-child(n+4){display:none}
 .juego .portada{aspect-ratio:auto;background:none;border-radius:var(--boceto-suave)}
 .juego .portada img{height:auto;object-fit:contain}
@@ -253,3 +259,6 @@ nav.indice a:hover i{transform:translateY(.1em) rotate(-7deg)}
 .redes ul{justify-content:flex-end;align-items:center;gap:2px 6px;margin:0}
 .redes a{border-bottom:0;padding:9px 10px;min-height:44px;min-width:44px;justify-content:center}
 .redes a.solo-icono svg{width:1.6em;height:1.6em}
+
+/* recuadro gris cuando falta un boceto o una portada */
+.bocetos figure.sin-imagen,.juego .portada.sin-imagen{aspect-ratio:4/5;width:100%;background:#3a3a3c;border:1px solid rgba(155,152,143,.35)}
