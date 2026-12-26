@@ -82,57 +82,9 @@
   </ul>
 </nav>
 
-<!-- INSIGHTS: iconos de logro (128x128) en columnas de tres que se pasean de izquierda a derecha.
-     Para poner uno nuevo: sustituye un hueco por <div class="insight" tabindex="0" data-titulo="Nombre" data-msg="Qué es / cuándo pasó"><img src="img/archivo.png" width="128" height="128" alt="Insight: Nombre"></div> -->
-<!-- Fechas de inicio de perfil: para cambiar una, edita el texto de data-msg de su insight. -->
-<div class="insights" role="group" aria-label="Insights">
-  <div class="insight" tabindex="0" data-titulo="Luthia" data-msg="10 de diciembre de 2026 · Publiqué mi archivo interactivo de ocarina, con partituras y digitaciones para ocarina de 12 agujeros. Lo hice porque no encontraba una página que me enseñara como yo quería.">
-    <img src="img/luthia_insight.png" width="128" height="128" alt="Insight: Luthia" onerror="this.parentNode.remove()">
-  </div>
-    <div class="insight" tabindex="0" data-titulo="Cúmulo estelar" data-msg="18 de diciembre de 2026 · Publiqué mi galaxia de juegos completados, donde cada juego se convierte en una estrella, un planeta o un sol.">
-      <img src="img/cumulo_insight.png" width="128" height="128" alt="Insight: Cúmulo estelar" onerror="this.parentNode.remove()">
-    </div>
-    <div class="insight" tabindex="0" data-titulo="Instagram" data-msg="Septiembre de 2026 · Abrí mi cuenta @kurakuma._.art, donde comparto mis bocetos en grafito.">
-      <img src="img/instagram_insight.png" width="128" height="128" alt="Insight: Instagram" onerror="this.parentNode.remove()">
-    </div>
-    <div class="insight" tabindex="0" data-titulo="TikTok" data-msg="1 de diciembre de 2026 · Abrí mi cuenta de TikTok para compartir también lo que hago allí.">
-      <img src="img/tiktok_insight.png" width="128" height="128" alt="Insight: TikTok" onerror="this.parentNode.remove()">
-    </div>
-    <div class="insight" tabindex="0" data-titulo="itch.io" data-msg="22 de octubre de 2026 · Abrí mi cuenta de itch.io y publiqué ese mismo día Pong mal programado, mi primer juego.">
-      <img src="img/itch_insight.png" width="128" height="128" alt="Insight: itch.io" onerror="this.parentNode.remove()">
-    </div>
-    <div class="insight" tabindex="0" data-titulo="Wattpad" data-msg="9 de octubre de 2026 · Abrí mi perfil y publiqué La ciudad de las horas sueltas, mi colección de relatos.">
-      <img src="img/wattpad_insight.png" width="128" height="128" alt="Insight: Wattpad" onerror="this.parentNode.remove()">
-    </div>
-    <div class="insight" tabindex="0" data-titulo="Inkspired" data-msg="9 de octubre de 2026 · Abrí mi perfil y publiqué también aquí La ciudad de las horas sueltas.">
-      <img src="img/inkspired_insight.png" width="128" height="128" alt="Insight: Inkspired" onerror="this.parentNode.remove()">
-    </div>
-    <div class="insight" tabindex="0" data-desde="2026-12-25" data-titulo="Primera Navidad de Lucion" data-msg="25 de diciembre de 2026 · Un chiste mío: una forma más humana de tratar a Lucion, mi personaje.">
-      <img src="img/lucion_navidad_insight.png" width="128" height="128" alt="Insight: Primera Navidad de Lucion" onerror="this.parentNode.remove()">
-    </div>
-
-    <div class="insight" tabindex="0" data-titulo="Primer retrato anime" data-msg="7 de marzo de 2025 · Retrato de L Lawliet (Death Note), mi primer personaje anime. De aquí salió todo lo demás.">
-      <img src="img/l_insight.png" width="128" height="128" alt="Insight: Primer retrato anime" onerror="this.parentNode.remove()">
-    </div>
-    <div class="insight" tabindex="0" data-titulo="Tomie" data-msg="16 de marzo de 2025 · Dibujo de Tomie (Junji Ito). Me enseñó el estilo y el cabello, y me enamoró de él.">
-      <img src="img/tomie_insight.png" width="128" height="128" alt="Insight: Tomie" onerror="this.parentNode.remove()">
-    </div>
-    <div class="insight" tabindex="0" data-titulo="Primer juego en Godot" data-msg="Hacia el 15 de octubre de 2026 · Empecé en Godot una semana antes de publicar, con el reto de aprender un motor nuevo.">
-      <img src="img/godot_insight.png" width="128" height="128" alt="Insight: Primer juego en Godot" onerror="this.parentNode.remove()">
-    </div>
-    <div class="insight" tabindex="0" data-titulo="Pong mal programado" data-msg="22 de octubre de 2026 · Mi primer juego hecho en Godot, publicado el mismo día que abrí mi cuenta de itch.io.">
-      <img src="img/pong_insight.png" width="128" height="128" alt="Insight: Pong mal programado" onerror="this.parentNode.remove()">
-    </div>
-    <div class="insight" tabindex="0" data-titulo="Breakout mal programado" data-msg="14 de noviembre de 2026 · Publicado en itch.io.">
-      <img src="img/breakout_insight.png" width="128" height="128" alt="Insight: Breakout mal programado" onerror="this.parentNode.remove()">
-    </div>
-    <div class="insight" tabindex="0" data-titulo="Primera melodía en ocarina" data-msg="Hacia el 20 de noviembre de 2026 · Empecé el 12 de noviembre y a los pocos días ya tocaba mis primeras melodías.">
-      <img src="img/ocarina_insight.png" width="128" height="128" alt="Insight: Primera melodía en ocarina" onerror="this.parentNode.remove()">
-    </div>
-
-    <div class="insight vacio" aria-hidden="true"><span class="hueco"></span></div>
-
-</div>
+<!-- Los insights se editan en insights.js -->
+<div class="insights" role="group" aria-label="Insights"></div>
+<script src="insights.js"></script>
 
 <main>
   <section id="bocetos" aria-labelledby="t1">
@@ -203,18 +155,34 @@
     <div class="seccion-num" aria-hidden="true">IV</div>
     <h2 class="seccion-titulo" id="t4">Páginas web</h2>
     <p class="seccion-desc">Proyectos que se abren en el navegador.</p>
-    <article class="relato">
+    <article class="relato con-captura">
+      <img class="captura" src="img/luthia_captura.webp" width="760" height="760" loading="lazy" alt="Partitura en LUTHIA con la digitación de ocarina bajo cada nota">
+      <div>
       <h3>LUTHIA · Archivo interactivo de ocarina</h3>
       <p>Partituras y digitaciones para ocarina de 12 agujeros.</p>
       <div class="botones">
         <a class="boton" href="https://kurakuma-dev.github.io/Luthia/" target="_blank" rel="noopener noreferrer"><img class="ico-img" src="img/luthia.png" alt="" width="96" height="96" onerror="this.remove()"><span>Abrir Luthia</span></a>
       </div>
+      </div>
     </article>
-    <article class="relato">
+    <article class="relato con-captura">
+      <img class="captura" src="img/cumulo_captura.webp" width="640" height="640" loading="lazy" alt="Galaxia de Cúmulo estelar con juegos como planetas unidos por líneas">
+      <div>
       <h3>CÚMULO ESTELAR · Galaxia de juegos completados</h3>
       <p>Tu colección de juegos completados, convertida en una galaxia de estrellas, planetas y soles.</p>
       <div class="botones">
         <a class="boton" href="https://kurakuma-dev.github.io/Cumulo-estelar/" target="_blank" rel="noopener noreferrer"><img class="ico-img" src="img/cumulo.svg" alt="" width="96" height="96" onerror="this.remove()"><span>Abrir Cúmulo estelar</span></a>
+      </div>
+      </div>
+    </article>
+    <article class="relato con-captura">
+      <img class="captura" src="img/arcano_captura.webp" width="800" height="800" loading="lazy" alt="Tablero de Ajedrez Arcano a media partida, con piezas especiales">
+      <div>
+      <h3>AJEDREZ ARCANO · Ajedrez con piezas especiales</h3>
+      <p>Juega contra la máquina o entre dos personas.</p>
+      <div class="botones">
+        <a class="boton" href="https://kurakuma-dev.github.io/Ajedrez-Arcano/" target="_blank" rel="noopener noreferrer"><img class="ico-img" src="img/arcano.svg" alt="" width="96" height="96" onerror="this.remove()"><span>Abrir Ajedrez Arcano</span></a>
+      </div>
       </div>
     </article>
   </section>
